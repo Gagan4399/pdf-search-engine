@@ -50,7 +50,6 @@ pdf_search_engine/
    - `2` — Take a 5-question fill-in-the-blank quiz
    - `3` — Quit
 
-*(Once this project is pushed to GitHub, you can also add a `git clone` command at the top of Setup using your repository URL.)*
 
 ## How It Works
 
