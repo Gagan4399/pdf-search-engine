@@ -1,0 +1,20 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Keep personal, large, or copyrighted PDFs off GitHub
+*.pdf
+pdfs/
+
+# Local test dumps
+ArtOfWar.txt
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
